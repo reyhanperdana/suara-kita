@@ -46,8 +46,8 @@ Jalankan melalui Live Server agar permintaan AJAX ke file JSON dapat dilakukan.
 Data masukan disimpan secara lokal menggunakan localStorage pada browser yang digunakan. Data tidak dikirim ke server.
 
 ## Dokumentasi
-Screenshot website: *akan ditambahkan setelah implementasi dan pengujian final.*
+Screenshot website: *https://drive.google.com/file/d/1yszY15aLBF2lV7SIQe_UMuT9GWYpgr-g/view?usp=sharing*
 
-Video tutorial: *tautan akan ditambahkan setelah video selesai dibuat.*
+Video tutorial: *https://drive.google.com/file/d/1u2sdJuj6zHzANhFNgV-UnUwKpIVlqyf5/view?usp=sharing*
 
 Website publik: *tautan GitHub Pages akan ditambahkan jika sudah dipublikasikan.*

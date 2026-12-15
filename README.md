@@ -50,4 +50,6 @@ Screenshot website: *https://drive.google.com/file/d/1yszY15aLBF2lV7SIQe_UMuT9GW
 
 Video tutorial: *https://youtu.be/I6zFi_jCLl0?si=aNNgUEx_oCgWkskq*
 
-Website publik: *tautan GitHub Pages akan ditambahkan jika sudah dipublikasikan.*
+Website publik: 
+-GitHub Repository: *https://github.com/reyhanperdana/suara-kita*
+-GitHub Pages:*https://github.com/reyhanperdana/suara-kita*

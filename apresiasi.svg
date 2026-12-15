@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t"><title id="t">Ilustrasi apresiasi: hati dan bintang</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3e8ff"/><stop offset="1" stop-color="#e9d5ff"/></linearGradient></defs>
+<rect width="640" height="360" fill="url(#g)"/>
+<circle cx="560" cy="60" r="90" fill="#fff" opacity=".35"/><circle cx="80" cy="310" r="110" fill="#fff" opacity=".3"/>
+<circle cx="320" cy="180" r="120" fill="#fff" opacity=".5"/>
+<path d="M320 285C210 210 170 165 170 123c0-34 26-58 58-58 40 0 74 38 92 62 18-24 52-62 92-62 32 0 58 24 58 58 0 42-40 87-150 162z" fill="#a855f7"/>
+<path d="M232 105c-16 6-26 20-26 36" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".6"/>
+<g fill="#fbbf24"><path d="M120 110l9 20 22 3-16 15 4 22-19-11-19 11 4-22-16-15 22-3z"/><path d="M520 200l9 20 22 3-16 15 4 22-19-11-19 11 4-22-16-15 22-3z"/><path d="M505 70l5 11 12 2-9 8 2 12-10-6-10 6 2-12-9-8 12-2z"/></g>
+<g fill="#fff"><path d="M150 250l5 11 11 5-11 5-5 11-5-11-11-5 11-5z"/></g>
+</svg>

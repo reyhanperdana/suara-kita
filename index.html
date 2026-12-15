@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="SuaraKita adalah website simulasi untuk menyampaikan kritik, saran, dan apresiasi."
+    />
+    <title>SuaraKita - Layanan Kritik dan Saran</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="#beranda" aria-label="SuaraKita beranda">
+          <span class="brand-mark">S</span>
+          <span>Suara<span class="brand-accent">Kita</span></span>
+        </a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Buka navigasi"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+        <nav class="main-nav" id="mainNav" aria-label="Navigasi utama">
+          <a href="#beranda" class="nav-link active">Beranda</a>
+          <a href="#tentang" class="nav-link">Tentang</a>
+          <a href="#formulir" class="nav-link">Kirim Masukan</a>
+          <a href="#daftar" class="nav-link">Daftar Masukan</a>
+        </nav>
+        <a class="button button-small nav-cta" href="#formulir"
+          >Sampaikan Masukan</a
+        >
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section" id="beranda">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow"
+              ><span class="eyebrow-dot"></span> LAYANAN KRITIK DAN SARAN</span
+            >
+            <h1>Suaramu Membantu Kami Menjadi <span>Lebih Baik.</span></h1>
+            <p class="hero-description">
+              Sampaikan kritik, saran, dan apresiasi melalui ruang masukan yang
+              sederhana, nyaman, dan mudah digunakan.
+            </p>
+            <div class="hero-actions">
+              <a class="button" href="#formulir"
+                >Kirim Masukan <span aria-hidden="true">→</span></a
+              >
+              <a class="text-link" href="#tentang">Pelajari lebih lanjut</a>
+            </div>
+            <div class="hero-note">
+              <span class="note-icon">✓</span> Masukanmu berarti untuk perbaikan
+              layanan.
+            </div>
+          </div>
+          <div class="hero-visual" aria-label="Ilustrasi percakapan">
+            <div class="visual-orb orb-one"></div>
+            <div class="visual-orb orb-two"></div>
+            <div class="message-card message-main">
+              <div class="message-icon">✦</div>
+              <div>
+                <strong>Suara kamu penting!</strong
+                ><span>Bagikan pengalamanmu.</span>
+              </div>
+            </div>
+            <div class="message-card message-secondary">
+              <span class="avatar">R</span>
+              <div>
+                <strong>Masukan diterima</strong
+                ><span>Terima kasih sudah berbagi.</span>
+              </div>
+              <span class="check-mark">✓</span>
+            </div>
+            <div class="visual-caption">Dengarkan · Evaluasi · Tingkatkan</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-section" id="tentang">
+        <div class="container">
+          <div class="section-heading centered">
+            <span class="eyebrow">TENTANG SUARAKITA</span>
+            <h2>Kami percaya setiap masukan <span>punya arti.</span></h2>
+            <p>
+              SuaraKita merupakan media simulasi untuk menyampaikan pendapat dan
+              penilaian terhadap layanan.
+            </p>
+          </div>
+          <div class="category-grid">
+            <article class="category-card">
+              <img
+                class="category-image"
+                src="images/kritik.svg"
+                alt="Ilustrasi kritik"
+                width="640"
+                height="360"
+                loading="lazy"
+              />
+              <h3>Kritik</h3>
+              <p>
+                Sampaikan hal yang perlu diperbaiki berdasarkan pengalamanmu.
+              </p>
+            </article>
+            <article class="category-card">
+              <img
+                class="category-image"
+                src="images/saran.svg"
+                alt="Ilustrasi saran"
+                width="640"
+                height="360"
+                loading="lazy"
+              />
+              <h3>Saran</h3>
+              <p>
+                Berikan ide atau usulan untuk meningkatkan kualitas layanan.
+              </p>
+            </article>
+            <article class="category-card">
+              <img
+                class="category-image"
+                src="images/apresiasi.svg"
+                alt="Ilustrasi apresiasi"
+                width="640"
+                height="360"
+                loading="lazy"
+              />
+              <h3>Apresiasi</h3>
+              <p>
+                Bagikan pengalaman positif dan hal baik yang patut
+                dipertahankan.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section form-section" id="formulir">
+        <div class="container form-layout">
+          <div class="form-intro">
+            <span class="eyebrow">FORMULIR MASUKAN</span>
+            <h2>Sampaikan <span>suaramu.</span></h2>
+            <p>
+              Isi formulir berikut dengan informasi yang jelas dan sopan. Kolom
+              bertanda bintang wajib diisi.
+            </p>
+            <div class="privacy-note">
+              <span>ⓘ</span>
+              <p>
+                <strong>Informasi simulasi</strong><br />Data disimpan pada
+                browser yang sedang digunakan dan tidak dikirim ke server.
+              </p>
+            </div>
+          </div>
+          <div class="form-card">
+            <div
+              id="formAlert"
+              class="alert"
+              role="status"
+              aria-live="polite"
+              hidden
+            ></div>
+            <form id="feedbackForm" novalidate>
+              <div class="field-row">
+                <div class="form-field">
+                  <label for="nama">Nama lengkap <span>*</span></label>
+                  <input
+                    id="nama"
+                    name="nama"
+                    type="text"
+                    placeholder="Masukkan nama kamu"
+                    maxlength="60"
+                    required
+                  />
+                  <small class="field-error" id="namaError"></small>
+                </div>
+                <div class="form-field">
+                  <label for="email">Alamat email <span>*</span></label>
+                  <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    placeholder="nama@email.com"
+                    maxlength="100"
+                    required
+                  />
+                  <small class="field-error" id="emailError"></small>
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="telepon">Nomor telepon <span>*</span></label>
+                <input
+                  id="telepon"
+                  name="telepon"
+                  type="tel"
+                  placeholder="Contoh: 081234567890"
+                  maxlength="20"
+                  autocomplete="tel"
+                  inputmode="tel"
+                  required
+                />
+                <small class="field-error" id="teleponError"></small>
+              </div>
+              <div class="field-row">
+                <div class="form-field">
+                  <label for="kategori">Kategori masukan <span>*</span></label>
+                  <select id="kategori" name="kategori" required>
+                    <option value="">Pilih kategori</option>
+                    <option value="Kritik">Kritik</option>
+                    <option value="Saran">Saran</option>
+                    <option value="Apresiasi">Apresiasi</option>
+                  </select>
+                  <small class="field-error" id="kategoriError"></small>
+                </div>
+                <div class="form-field">
+                  <label for="rating">Penilaian layanan <span>*</span></label>
+                  <select id="rating" name="rating" required>
+                    <option value="">Pilih penilaian</option>
+                    <option value="5">5 - Sangat baik</option>
+                    <option value="4">4 - Baik</option>
+                    <option value="3">3 - Cukup</option>
+                    <option value="2">2 - Kurang</option>
+                    <option value="1">1 - Sangat kurang</option>
+                  </select>
+                  <small class="field-error" id="ratingError"></small>
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="pesan">Isi kritik dan saran <span>*</span></label>
+                <textarea
+                  id="pesan"
+                  name="pesan"
+                  rows="5"
+                  minlength="10"
+                  maxlength="500"
+                  placeholder="Ceritakan masukan atau pengalaman kamu (minimal 10 karakter)..."
+                  required
+                ></textarea>
+                <div class="input-meta">
+                  <small class="field-error" id="pesanError"></small
+                  ><small id="charCount">0/500</small>
+                </div>
+              </div>
+              <button class="button submit-button" type="submit">
+                Kirim Masukan <span aria-hidden="true">→</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section feedback-section" id="daftar">
+        <div class="container">
+          <div class="list-heading">
+            <div>
+              <span class="eyebrow">SUARA PENGGUNA</span>
+              <h2>Daftar <span>masukan.</span></h2>
+              <p>Masukan yang tersimpan pada browser ini.</p>
+            </div>
+            <div class="total-box">
+              <strong id="totalFeedback">0</strong><span>Total masukan</span>
+            </div>
+          </div>
+          <div id="feedbackList" class="feedback-list">
+            <div class="empty-state" id="emptyState">
+              <div class="empty-icon">✉</div>
+              <h3>Belum ada masukan</h3>
+              <p>Masukan yang kamu kirim akan muncul di bagian ini.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section guide-section" id="panduan">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">INFORMASI</span>
+            <h2>Panduan kategori <span>masukan.</span></h2>
+            <p>Kenali jenis masukan sebelum mengisi formulir.</p>
+          </div>
+          <div id="categoryInfo" class="guide-grid" aria-live="polite">
+            <p class="loading-message">Memuat informasi kategori...</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <a class="brand footer-brand" href="#beranda"
+          ><span class="brand-mark">S</span
+          ><span>Suara<span class="brand-accent">Kita</span></span></a
+        >
+        <p>Setiap Masukan Berarti.</p>
+        <small
+          >Proyek UAS Pemrograman Web 1 Reyhan · Universitas Pamulang ·
+          2026</small
+        >
+      </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

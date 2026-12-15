@@ -1,0 +1,17 @@
+[
+  {
+    "nama": "Kritik",
+    "deskripsi": "Masukan yang berisi penilaian atau hal-hal yang perlu diperbaiki dari suatu layanan.",
+    "gambar": "images/kritik.svg"
+  },
+  {
+    "nama": "Saran",
+    "deskripsi": "Ide atau usulan yang dapat dipertimbangkan untuk meningkatkan kualitas layanan.",
+    "gambar": "images/saran.svg"
+  },
+  {
+    "nama": "Apresiasi",
+    "deskripsi": "Ungkapan penghargaan terhadap pengalaman atau pelayanan yang dinilai positif.",
+    "gambar": "images/apresiasi.svg"
+  }
+]

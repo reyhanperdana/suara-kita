@@ -54,4 +54,4 @@ Website publik:
 
 -GitHub Repository: *https://github.com/reyhanperdana/suara-kita*
 
--GitHub Pages: *https://github.com/reyhanperdana/suara-kita*
+-GitHub Pages: *https://reyhanperdana.github.io/suara-kita/*

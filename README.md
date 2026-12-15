@@ -48,6 +48,6 @@ Data masukan disimpan secara lokal menggunakan localStorage pada browser yang di
 ## Dokumentasi
 Screenshot website: *https://drive.google.com/file/d/1yszY15aLBF2lV7SIQe_UMuT9GWYpgr-g/view?usp=sharing*
 
-Video tutorial: *https://drive.google.com/file/d/1u2sdJuj6zHzANhFNgV-UnUwKpIVlqyf5/view?usp=sharing*
+Video tutorial: *https://youtu.be/I6zFi_jCLl0?si=aNNgUEx_oCgWkskq*
 
 Website publik: *tautan GitHub Pages akan ditambahkan jika sudah dipublikasikan.*
